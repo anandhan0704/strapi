@@ -39,8 +39,7 @@
     "blogs": {
       "type": "relation",
       "relation": "manyToMany",
-      "target": "api::blog.blog",
-      "mappedBy": "categories"
+      "target": "api::blog.blog"
     },
     "parent": {
       "type": "relation",

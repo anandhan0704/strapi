@@ -51,14 +51,12 @@
     "categories": {
       "type": "relation",
       "relation": "manyToMany",
-      "target": "api::category.category",
-      "mappedBy": "blogs"
+      "target": "api::category.category"
     },
     "tags": {
       "type": "relation",
       "relation": "manyToMany",
-      "target": "api::tag.tag",
-      "mappedBy": "blogs"
+      "target": "api::tag.tag"
     },
     "readingTime": {
       "type": "integer",
